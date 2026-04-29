@@ -37,3 +37,4 @@ terraform/aws/*.zip
 terraform/aws/terraform.tfars
 node_modules/
 .vault_pass
+terraform/azure/.terraform/
