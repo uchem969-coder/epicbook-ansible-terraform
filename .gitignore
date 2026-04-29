@@ -35,3 +35,5 @@ terraform/aws/terraform.tfstate.backup
 terraform/aws/terraform-provider-aws*
 terraform/aws/*.zip
 terraform/aws/terraform.tfars
+node_modules/
+.vault_pass
