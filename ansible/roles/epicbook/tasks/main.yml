@@ -127,7 +127,6 @@
 - name: Stop existing pm2 epicbook process
   command: pm2 delete epicbook
   become: yes
-  become_user: "{{ app_user }}"
   ignore_errors: yes
   environment:
     PM2_HOME: /var/www/.pm2
@@ -140,12 +139,10 @@
     PORT: "{{ app_port }}"
     PM2_HOME: /var/www/.pm2
   become: yes
-  become_user: "{{ app_user }}"
 
 - name: Save pm2 process list
   command: pm2 save
   become: yes
-  become_user: "{{ app_user }}"
   environment:
     PM2_HOME: /var/www/.pm2
 

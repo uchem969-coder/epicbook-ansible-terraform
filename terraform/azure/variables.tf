@@ -1,17 +1,17 @@
-variable "region" {
-  default = "eu-north-1"
+variable "location" {
+  default = "South Africa North"
 }
 
 variable "resource_prefix" {
   default = "epicbook-prod"
 }
 
-variable "instance_type" {
-  default = "t3.micro"
+variable "vm_size" {
+  default = "Standard_B2ats_v2"
 }
 
 variable "admin_username" {
-  default = "ubuntu"
+  default = "azureuser"
 }
 
 variable "ssh_public_key_path" {
@@ -27,6 +27,6 @@ variable "db_user" {
 }
 
 variable "db_password" {
-  description = "RDS database password"
+  description = "MySQL database password"
   sensitive   = true
 }
